@@ -1,3 +1,5 @@
+> Demo prototype. The canonical repository is [cutting-crew](https://github.com/16alves02/cutting-crew).
+
 # CUTTING CREW: protótipo de website
 
 Versão demo de uma página só (React + TypeScript + Vite), para apresentação à barbearia. Protótipo privado e não oficial: não publicar nem indexar sem autorização.
